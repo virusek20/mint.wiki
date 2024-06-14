@@ -1,1 +1,1 @@
-Welcome to the mint wiki!
+Welcome to the mint wiki! Check the sidebar for guides / format specifications.
