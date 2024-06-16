@@ -1,5 +1,7 @@
 ## Preparing your game for modding
-This tool has only been tested on the GOG and original PC versions of the game. Master Collection might work assuming the file formats did not change. Original PS1 version uses the same formats for models and textures, but different containers for game data.
+This tool has only been tested on the GOG and original PC versions of the game.
+
+Master Collection and original PS1 version use the same formats for models and textures, but different containers for game data.
 
 0) Patch your game with https://mgs.w00ty.com/mgs1/launcher for general QOL improvements.
 1) Unpack the `stage.mgz` file in the game install directory. It's just a renamed `.zip` file, so any standard tool (e.g. 7-Zip) will work.
